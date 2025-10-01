@@ -24,7 +24,7 @@ export default function Header() {
                 {/* Navigation desktop */}
                 <nav className="hidden items-center space-x-6 md:flex">
                     <a
-                        href="#about"
+                        href="/"
                         className="relative text-sm font-medium text-gray-700 transition-colors hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full"
                     >
                         À propos de moi
@@ -77,13 +77,13 @@ export default function Header() {
 
             {/* Menu mobile déroulant */}
             <div className={`md:hidden transition-all duration-300 ease-in-out ${isMobileMenuOpen
-                    ? 'max-h-64 opacity-100'
-                    : 'max-h-0 opacity-0 overflow-hidden'
+                ? 'max-h-64 opacity-100'
+                : 'max-h-0 opacity-0 overflow-hidden'
                 }`}>
                 <div className="border-t border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-950">
                     <div className="space-y-1 px-4 py-3">
                         <a
-                            href="#about"
+                            href="/"
                             onClick={() => setIsMobileMenuOpen(false)}
                             className="block rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-white"
                         >
