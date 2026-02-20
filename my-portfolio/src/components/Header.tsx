@@ -31,13 +31,13 @@ export default function Header() {
                         À propos de moi
                     </Link>
                     <Link
-                        href="/projets"
+                        href="/#projects"
                         className="relative text-sm font-medium text-gray-700 transition-colors hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full"
                     >
                         Projets
                     </Link>
                     <Link
-                        href="/contact"
+                        href="/#contact"
                         className="relative text-sm font-medium text-gray-700 transition-colors hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full"
                     >
                         Contact
@@ -91,14 +91,14 @@ export default function Header() {
                             À propos de moi
                         </Link>
                         <Link
-                            href="/projets"
+                            href="/#projects"
                             onClick={() => setIsMobileMenuOpen(false)}
                             className="block rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-white"
                         >
                             Projets
                         </Link>
                         <Link
-                            href="/contact"
+                            href="/#contact"
                             onClick={() => setIsMobileMenuOpen(false)}
                             className="block rounded-md px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-white"
                         >
