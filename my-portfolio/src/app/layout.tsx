@@ -32,7 +32,7 @@ export default function RootLayout({
         <VideoBackground />
         <Header />
         {children}
-        <footer className="sticky bottom-0 border-t border-gray-200 bg-white/90 px-4 py-6 text-center text-sm text-gray-600 backdrop-blur-sm dark:border-gray-800 dark:bg-gray-950/90 dark:text-gray-400 sm:px-6 md:px-8">
+        <footer className="border-t border-gray-200 bg-white/90 px-4 py-6 text-center text-sm text-gray-600 backdrop-blur-sm dark:border-gray-800 dark:bg-gray-950/90 dark:text-gray-400 sm:px-6 md:px-8">
           <div className="mt-2 flex justify-center gap-6">
             <a
               href="https://github.com/zbouqalba"
