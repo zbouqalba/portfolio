@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "../components/Header";
 import VideoBackground from "../components/VideoBackground";
+import IntroAnimation from "../components/IntroAnimation";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,25 +28,26 @@ export default function RootLayout({
   return (
     <html lang="fr">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-[#141414] text-white min-h-screen`}
       >
+        <IntroAnimation />
         <VideoBackground />
         <Header />
         {children}
-        <footer className="sticky bottom-0 border-t border-gray-200 bg-white/90 px-4 py-6 text-center text-sm text-gray-600 backdrop-blur-sm dark:border-gray-800 dark:bg-gray-950/90 dark:text-gray-400 sm:px-6 md:px-8">
-          <div className="mt-2 flex justify-center gap-6">
+        <footer className="mt-12 border-t border-zinc-800 bg-[#141414] px-4 py-8 text-center text-sm text-zinc-500 sm:px-6 md:px-8">
+          <div className="mb-4 flex justify-center gap-6">
             <a
               href="https://github.com/zbouqalba"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-blue-600 transition-colors dark:hover:text-blue-400"
+              className="hover:text-zinc-300 transition-colors"
             >
               GitHub
             </a>
-            <span className="text-gray-400">•</span>
+            <span className="text-zinc-700">•</span>
             <a
               href="#Contact"
-              className="hover:text-blue-600 transition-colors dark:hover:text-blue-400"
+              className="hover:text-zinc-300 transition-colors"
             >
               Contact
             </a>
@@ -53,7 +55,6 @@ export default function RootLayout({
           {new Date().getFullYear()} BOUQALBA Ziyad. Tous droits réservés.
         </footer>
       </body>
-
     </html>
   );
 }

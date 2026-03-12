@@ -1,0 +1,84 @@
+.netflix-intro-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background-color: #141414;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Fade out background after zoom */
+  animation: fadeOutBg 0.5s 3.5s forwards;
+}
+
+.netflix-z-container {
+  position: relative;
+  width: 150px;
+  height: 180px;
+  /* Zoom the Z into the camera */
+  animation: zoomIntoZ 1.5s 2.0s cubic-bezier(0.75, 0, 0.25, 1) forwards;
+}
+
+.netflix-z-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+/* Base styles for the paths */
+.z-path {
+  fill: none;
+  stroke-linecap: square;
+}
+
+/* Top horizontal bar: L -> R */
+.z-path-1 {
+  stroke: #b20710;
+  stroke-width: 32;
+  stroke-dasharray: 140;
+  stroke-dashoffset: 140;
+  animation: drawPath 0.4s 0.2s ease-in forwards;
+}
+
+/* Diagonal bar: Top Right -> Bottom Left */
+.z-path-2 {
+  stroke: url(#zGradient);
+  stroke-width: 34;
+  stroke-dasharray: 175;
+  stroke-dashoffset: 175;
+  animation: drawPath 0.4s 0.6s ease-in forwards;
+  /* Add shadow to pop over the top/bottom bars */
+  filter: drop-shadow(-5px 0px 8px rgba(0,0,0,0.6));
+}
+
+/* Bottom horizontal bar: L -> R */
+.z-path-3 {
+  stroke: #b20710;
+  stroke-width: 32;
+  stroke-dasharray: 140;
+  stroke-dashoffset: 140;
+  animation: drawPath 0.4s 1.0s ease-in forwards;
+}
+
+@keyframes drawPath {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes zoomIntoZ {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(80);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeOutBg {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}

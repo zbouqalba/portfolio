@@ -16,14 +16,14 @@ export default function VideoBackground() {
     <>
       {/* Fallback background coloré */}
       <div 
-        className="fixed inset-0 bg-gradient-to-r from-blue-600 to-purple-700" 
+        className="fixed inset-0 bg-[#141414]" 
         style={{ zIndex: -30 }}
       ></div>
       
       {/* Vidéo en arrière-plan global */}
       <video
         ref={videoRef}
-        className="fixed inset-0 w-full h-full object-cover"
+        className="fixed inset-0 w-full h-full object-cover opacity-30"
         style={{ zIndex: -20 }}
         autoPlay
         muted
@@ -33,7 +33,6 @@ export default function VideoBackground() {
         preload="auto"
         onError={(e) => {
           console.error('Video error:', e);
-          // En cas d'erreur, assure-toi que le fallback est visible
         }}
         onLoadedData={() => console.log('Video loaded successfully')}
         onCanPlay={() => console.log('Video can play')}
@@ -42,8 +41,8 @@ export default function VideoBackground() {
         <source src="/12421437_1920_1080_30fps.mp4" type="video/mp4" />
       </video>
       
-      {/* Léger overlay pour améliorer la lisibilité du texte */}
-      <div className="fixed inset-0 bg-black/20" style={{ zIndex: -10 }}></div>
+      {/* Léger overlay pour s'assurer que le fond reste sombre */}
+      <div className="fixed inset-0 bg-black/40" style={{ zIndex: -10 }}></div>
     </>
   );
 }
