@@ -2,8 +2,6 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "../components/Header";
-import VideoBackground from "../components/VideoBackground";
-import IntroAnimation from "../components/IntroAnimation";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -28,26 +26,24 @@ export default function RootLayout({
   return (
     <html lang="fr">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-[#141414] text-white min-h-screen`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-[#0a0a0a] text-white min-h-screen`}
       >
-        <IntroAnimation />
-        <VideoBackground />
         <Header />
         {children}
-        <footer className="mt-12 border-t border-zinc-800 bg-[#141414] px-4 py-8 text-center text-sm text-zinc-500 sm:px-6 md:px-8">
+        <footer className="mt-12 border-t border-zinc-800/50 bg-[#0a0a0a] px-4 py-8 text-center text-sm text-zinc-500 sm:px-6 md:px-8">
           <div className="mb-4 flex justify-center gap-6">
             <a
               href="https://github.com/zbouqalba"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-zinc-300 transition-colors"
+              className="hover:text-[#dc2626] transition-colors"
             >
               GitHub
             </a>
             <span className="text-zinc-700">•</span>
             <a
-              href="#Contact"
-              className="hover:text-zinc-300 transition-colors"
+              href="/contact"
+              className="hover:text-[#dc2626] transition-colors"
             >
               Contact
             </a>
